@@ -1,0 +1,6 @@
+{
+  "name": "Freedom Architecture AI Audit",
+  "description": "An interactive assessment system to analyze user setups across Income, Assets, Leverage, Platform Risk, and Options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

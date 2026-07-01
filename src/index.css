@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Wistia Video Styling Requirements */
+.video-builder-element, 
+.hl-el-video, 
+wistia-player, 
+wistia-player *,
+iframe {
+  border-radius: 0px !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.alex-style-vsl-wrapper {
+  position: relative;
+  width: 100%;
+  /* 16:9 Aspect Ratio */
+  padding-top: 56.25%; 
+  overflow: hidden;
+}
+
+.alex-style-vsl-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+}
